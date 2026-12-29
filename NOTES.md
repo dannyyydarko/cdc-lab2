@@ -2,7 +2,7 @@
 
 Team: Daniyal Shaken, Rauan Zhanauov
 
-**AI use:** Claude (Claude Code) wrote the code in `node.py` and the `Dockerfile`, and drafted these notes.
+
 
 **How to run my image:** the image is public, no login needed. From this folder, start all three nodes:
 
